@@ -55,12 +55,3 @@ def generate_response(prompt, model):
         raise ValueError("Failed to generate response")
     return {"messages": [response]} 
 
-
-# generate response from gemini model
-# def generate_response(prompt,model="gemini-3-flash-preview"):
-#     '''
-#     @param model: the gemini API model to call
-#     @param prompt: prompt for the API model
-#     '''
-#     response = client.models.generate_content(model=model, contents=prompt)
-#     return response
